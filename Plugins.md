@@ -1,0 +1,1 @@
+- WP Retina 2x : For generating 2x PPI images
