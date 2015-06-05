@@ -3,6 +3,8 @@
 - _strap : https://github.com/ptbello/_strap
 - underscores : http://underscores.me/
 - bootstrap : http://getbootstrap.com/
+- username : paladins
+- password : $[bux]15
 
 ## PHP Development Enviroment
 We will be using XAMPP to work with wordpress.
